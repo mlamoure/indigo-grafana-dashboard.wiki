@@ -5,5 +5,8 @@ Both InfluxDB and Grafana are within the plugin, nothing is installed outside of
 
 # Configuration
 
+
+_Note: The Influx Data Location can get large.  Mine is 3GB with a years worth of historical data in it._
+
 # Migration of a previous instance of InfluxDB
 
