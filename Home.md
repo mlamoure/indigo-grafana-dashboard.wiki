@@ -1,10 +1,13 @@
 # What this plugin does
-This plugin includes both InfluxDB (a time series database) and Grafana.  Previous plugins that worked to do this required steps for installation outside of Indigo.  This plugin does not, thus simplifying the installation and management.
+This plugin builds a time-series dashboard for Indigo (indigodomo.com) home automation software.  It uses two components to make this happen: a time series database called InfluxDB, and a data visualization tool called Grafana.
 
-Both InfluxDB and Grafana are within the plugin, nothing is installed outside of the plugin directory.  The plugin config asks for a location to put the Influx and Grafana data only.  This is so that your historical data and dashboards are not wiped during each plugin update.
+This plugin includes both InfluxDB and Grafana within it.  Previous plugins that worked to do this required steps for installation outside of Indigo.  This plugin does not, thus simplifying the installation and management.
+
+Both InfluxDB and Grafana are included within the plugin, nothing is installed outside of the plugin directory.  The plugin config asks for a location to put the Influx and Grafana data only.  This is so that your historical data and dashboards are not wiped during each plugin update.
 
 # Configuration
 
+1. Install the latest version of the plugin through the releases page:
 
 _Note: The Influx Data Location can get large.  Mine is 3GB with a years worth of historical data in it._
 
