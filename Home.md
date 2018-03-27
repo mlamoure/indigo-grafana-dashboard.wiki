@@ -8,6 +8,7 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 # Configuration
 
 1. Install the latest version of the plugin through the releases page:
+1. 
 
 _Note: The Influx Data Location can get large.  Mine is 3GB with a years worth of historical data in it._
 
