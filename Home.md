@@ -8,10 +8,11 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 # Configuration
 
 1. Install the latest version of the plugin through the releases page:
-1. 
+1. Configure the plugin, at a minimum supplying the Influx and Grafana Data directories.
 
-_Note: The Influx Data Location can get large.  Mine is 3GB with a years worth of historical data in it._
+* InfluxDB Data Location: Influx is a time series database that will store your device log history so that it can be visualized in Grafana.  Depending on the configuration of this plugin, InfluxDB may archive 2-3GB of data per year (or more), based on how many devices you choose to send to InfluxDB (configuratble via the inclusion/exclusion plugin config dialog).  See the wiki document for more information.
 
+* Grafana Data Location: Grafana does not store very much data.  It will keep any customizations to your dashboard in this location and minimal logs.
 
 # Migration of a previous instance of InfluxDB
 
@@ -27,5 +28,4 @@ When using the built-in InfluxDB and Grafana servers, the plugin manages the con
 * InfluxDB Server: 1.5.1
 * Grafana Server: 5.0.3
 * Influx Python Client: 5.0.0 
-
 
