@@ -15,6 +15,18 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 * Grafana Data Location: Grafana does not store very much data.  It will keep any customizations to your dashboard in this location and minimal logs.
 
 # Migration of a previous instance of InfluxDB
+To move your prior instance of Influx:
+1. Make a BACKUP
+1. Configure the plugin so that the data directory is properly configured, and that the database name, user, and password matches the database name of your external instance  
+1. Verify that the InfluxDB Server is starting properly
+1. Stop the server by disabling the plugin
+1. Go to the data directory of your old server and copy the data, meta, and wal directories.
+1. Go to the data directory of your new server and delete the data, meta, and wal directories.
+1. Paste the data directory of the old server into the new server data directory and wait for the copy to complete.
+
+# Migration of a previous instance of Grafana
+Stop your Grafana servers.
+Copy the grafana.db of your old instance to the data directory of the new instance.
 
 # Security
 When using the built-in InfluxDB and Grafana servers, the plugin manages the configuration file for these servers.
