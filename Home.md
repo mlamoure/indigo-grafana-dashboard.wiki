@@ -15,7 +15,7 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 * Grafana Data Location: Grafana does not store very much data.  It will keep any customizations to your dashboard in this location and minimal logs.
 
 3. Once Influx and Grafana have sucessfully been started (review event log), browse to the Grafana URL as provided by the event log.
-4. Log into Grafana using the default login / password to grafana, which is: grafana/grafana.  I recommend changing this now that you are logged in.
+4. Log into Grafana using the default login / password to grafana, which is: admin/admin.  I recommend changing this now that you are logged in.
 5. Browse to the Data Sources and create a new Data Source
 * Name: Indigo
 * Type: InfluxDB
