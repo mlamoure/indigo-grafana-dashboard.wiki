@@ -8,22 +8,22 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 # Configuration
 
 1. Install the latest version of the plugin through the releases page:
-1. Configure the plugin, at a minimum supplying the Influx and Grafana Data directories.
+2. Configure the plugin, at a minimum supplying the Influx and Grafana Data directories.
 
 * InfluxDB Data Location: Influx is a time series database that will store your device log history so that it can be visualized in Grafana.  Depending on the configuration of this plugin, InfluxDB may archive 2-3GB of data per year (or more), based on how many devices you choose to send to InfluxDB (configuratble via the inclusion/exclusion plugin config dialog).  See the wiki document for more information.
 
 * Grafana Data Location: Grafana does not store very much data.  It will keep any customizations to your dashboard in this location and minimal logs.
 
-1. Once Influx and Grafana have sucessfully been started (review event log), browse to the Grafana URL as provided by the event log.
-1. Log into Grafana using the default login / password to grafana, which is: grafana/grafana.  I recommend changing this now that you are logged in.
-1. Browse to the Data Sources and create a new Data Source
+3. Once Influx and Grafana have sucessfully been started (review event log), browse to the Grafana URL as provided by the event log.
+4. Log into Grafana using the default login / password to grafana, which is: grafana/grafana.  I recommend changing this now that you are logged in.
+5. Browse to the Data Sources and create a new Data Source
 * Name: Indigo
 * Type: InfluxDB
 * URL: http://localhost:8086
 * Database: Indigo (or whatever you changed it to in the advanced config)
 * User: influx (or whatever you changed it to in the advanced config)
 * Password: influx (or whatever you changed it to in the advanced config)
-1. Create a dashboard.  Good luck!
+6. Create a dashboard.  Good luck!
 
 # Migration of a previous instance of InfluxDB
 To move your prior instance of Influx:
