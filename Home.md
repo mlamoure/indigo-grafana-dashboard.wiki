@@ -18,12 +18,12 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 1. Log into Grafana using the default login / password to grafana, which is: grafana/grafana.  I recommend changing this now that you are logged in.
 1. Browse to the Data Sources and create a new Data Source
 
-* Name: Indigo
-* Type: InfluxDB
-* URL: http://localhost:8086
-* Database: Indigo (or whatever you changed it to in the advanced config)
-* User: influx (or whatever you changed it to in the advanced config)
-* Password: influx (or whatever you changed it to in the advanced config)
+** Name: Indigo
+** Type: InfluxDB
+** URL: http://localhost:8086
+** Database: Indigo (or whatever you changed it to in the advanced config)
+** User: influx (or whatever you changed it to in the advanced config)
+** Password: influx (or whatever you changed it to in the advanced config)
 
 1. Create a dashboard.  Good luck!
 
