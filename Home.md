@@ -10,7 +10,7 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 1. Install the latest version of the plugin through the releases page:
 2. Configure the plugin, at a minimum supplying the Influx and Grafana Data directories.
 
-* InfluxDB Data Location: Influx is a time series database that will store your device log history so that it can be visualized in Grafana.  Depending on the configuration of this plugin, InfluxDB may archive 2-3GB of data per year (or more), based on how many devices you choose to send to InfluxDB (configuratble via the inclusion/exclusion plugin config dialog).  See the wiki document for more information.
+* InfluxDB Data Location: Influx is a time series database that will store your device log history so that it can be visualized in Grafana.  Depending on the configuration of this plugin, InfluxDB may archive 2-3GB of data per year (or more), based on how many devices you choose to send to InfluxDB (configurable via the inclusion/exclusion plugin config dialog).  See the wiki document for more information.
 
 * Grafana Data Location: Grafana does not store very much data.  It will keep any customizations to your dashboard in this location and minimal logs.
 
