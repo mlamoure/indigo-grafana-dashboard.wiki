@@ -20,9 +20,9 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 * Name: Indigo
 * Type: InfluxDB
 * URL: http://localhost:8086
-* Database: Indigo (or whatever you changed it to in the advanced config)
-* User: influx (or whatever you changed it to in the advanced config)
-* Password: influx (or whatever you changed it to in the advanced config)
+* Database: indigo (or whatever you changed it to in the advanced config)
+* User: indigo (or whatever you changed it to in the advanced config)
+* Password: indigo (or whatever you changed it to in the advanced config)
 6. Create a dashboard.  Good luck!
 
 # Migration of a previous instance of InfluxDB
