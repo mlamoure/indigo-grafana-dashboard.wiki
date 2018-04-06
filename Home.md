@@ -23,7 +23,11 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 * Database: indigo (or whatever you changed it to in the advanced config)
 * User: indigo (or whatever you changed it to in the advanced config)
 * Password: indigo (or whatever you changed it to in the advanced config)
-6. You will find a default dashboard with some examples you can look at.  However, each panel will need to be edited, select your data source, and saved in order to load (I'm looking into how to avoid this).  Or, create your own a dashboard from scratch.  Good luck!
+6. You will find a default dashboard with some examples you can look at.  Click "Dashboards" -> "Manage" if you do not see it initially.  
+
+If using the example dashboard, click the "Settings" and make the dashboard editable.
+
+Once that is done, each panel in the example dashboard will need to be edited, select your data source, and saved in order to load (I'm looking into how to avoid this).  Or, create your own a dashboard from scratch.  Good luck!
 
 # Migration of a previous instance of InfluxDB
 To move your prior instance of Influx:
