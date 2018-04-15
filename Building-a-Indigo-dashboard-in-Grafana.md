@@ -49,3 +49,12 @@ For more information, see "Regex matching" [here](http://docs.grafana.org/featur
 
 **Result**:
 ![](https://raw.githubusercontent.com/mlamoure/indigo-grafana-dashboard/master/wiki_images/discrete_multiple_device.png)
+
+# Graph panels
+
+## Single temperature graph example
+
+![](https://raw.githubusercontent.com/mlamoure/indigo-grafana-dashboard/master/wiki_images/graph_single_device_query.png)
+
+**Result**
+![](https://raw.githubusercontent.com/mlamoure/indigo-grafana-dashboard/master/wiki_images/graph_temperature.png)
