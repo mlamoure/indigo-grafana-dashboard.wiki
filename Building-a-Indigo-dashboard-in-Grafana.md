@@ -52,7 +52,7 @@ For more information, see "Regex matching" [here](http://docs.grafana.org/featur
 
 ## Value mapping for Discrete panels
 Discrete panels often require value mapping to make sense.  Here is an example:
-![](https://raw.githubusercontent.com/mlamoure/indigo-grafana-dashboard/master/wiki_images/value_mapping.png)
+![](https://raw.githubusercontent.com/mlamoure/indigo-grafana-dashboard/master/wiki_images/discrete_value_mapping.png)
 
 # Graph panels
 
