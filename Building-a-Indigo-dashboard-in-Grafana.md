@@ -14,4 +14,4 @@ The most interesting panels in Grafana for home automation are:
 ## Example queries for InfluxDB / Indigo
 
 ### Boolean variable query
-![](indigo-grafana-dashboard/wiki_images/Discrete_single_variable.png)
+![](https://github.com/mlamoure/indigo-grafana-dashboard/wiki_images/Discrete_single_variable.png)
