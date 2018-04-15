@@ -15,4 +15,3 @@ The most interesting panels in Grafana for home automation are:
 
 ### Boolean variable query
 
-
