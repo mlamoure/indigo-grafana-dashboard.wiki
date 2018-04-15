@@ -19,6 +19,9 @@ The most interesting panels in Grafana for home automation are:
 ### Multiple device metric example
 In this example, the indigo setup has motion sensors that are all commonly have the word "Motion" in them, such as "Living room motion sensor".  To show the transitions between active and inactive (motion and no motion), we can do a query that will pull all devices with "Motion" in the name.  However, if we have devices that match that pattern that we don't want to be included, we can add conditions to exclude them.
 
+The query notion for Influx to match a pattern is > field =~ /pattern/
+
+
 ![](https://raw.githubusercontent.com/mlamoure/indigo-grafana-dashboard/master/wiki_images/discrete_multiple_device_query.png)
 
 **Result**:
