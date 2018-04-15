@@ -15,3 +15,4 @@ The most interesting panels in Grafana for home automation are:
 
 ### Boolean variable query
 
+[[indigo-grafana-dashboard/wiki_images/Discrete_single_variable.png]]
