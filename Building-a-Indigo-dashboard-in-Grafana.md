@@ -22,6 +22,6 @@ In this example, the indigo setup has motion sensors that are all commonly have 
 ![](https://raw.githubusercontent.com/mlamoure/indigo-grafana-dashboard/master/wiki_images/discrete_multiple_device_query.png)
 
 Result:
-![](https://raw.githubusercontent.com/mlamoure/indigo-grafana-dashboard/master/wiki_images/Discrete_single_variable.png)
+![](https://raw.githubusercontent.com/mlamoure/indigo-grafana-dashboard/master/wiki_images/Discrete_multiple_device.png)
 
 
