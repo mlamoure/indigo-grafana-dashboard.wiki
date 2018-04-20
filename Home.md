@@ -23,11 +23,13 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 * Database: indigo (or whatever you changed it to in the advanced config)
 * User: indigo (or whatever you changed it to in the advanced config)
 * Password: indigo (or whatever you changed it to in the advanced config)
-6. You will find a default dashboard with some examples you can look at.  Click "Dashboards", "Manage" if you do not see it initially.  
 
-If using the example dashboard, click the "Settings" and make the dashboard editable.
+# Example Dashboard
+1. On the left side of Grafana, select the "+" Icon, then select "Import"
+2. Type this URL into the dashboard URL field: 
+3. Select the data source you set up in the initial configuration
 
-Once that is done, each panel in the example dashboard will need to be edited, select your data source, and saved in order to load (I'm looking into how to avoid this unfortunate step).  Or, create your own a dashboard from scratch.  Good luck!
+Once you create your first dashboard using the example provided, you should see the panels but may not see much data if the Grafana Indigo plugin has not been running for long.  Let the plugin begin to log more data and you will start to see your devices load on your dashboard.
 
 # Migration of a previous instance of InfluxDB
 To move your prior instance of Influx:
