@@ -26,7 +26,7 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 
 # Example Dashboard
 1. On the left side of Grafana, select the "+" Icon, then select "Import"
-2. Type this URL into the dashboard URL field: 
+2. Copy the JSON code from this file to your clipboard, and paste it in to the "Or Paste JSON" box: [JSON Dashboard](https://raw.githubusercontent.com/mlamoure/indigo-grafana-dashboard/master/example_indigo_dashboard.json)
 3. Select the data source you set up in the initial configuration
 
 Once you create your first dashboard using the example provided, you should see the panels but may not see much data if the Grafana Indigo plugin has not been running for long.  Let the plugin begin to log more data and you will start to see your devices load on your dashboard.
