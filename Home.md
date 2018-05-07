@@ -55,5 +55,5 @@ When using the built-in InfluxDB and Grafana servers, the plugin manages the con
 # Included dependencies
 
 * InfluxDB Server: 1.5.1
-* Grafana Server: 5.0.3
+* Grafana Server: 5.1
 * Influx Python Client: 5.0.0 
