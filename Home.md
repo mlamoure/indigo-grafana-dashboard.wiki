@@ -23,6 +23,7 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 * Database: indigo (or whatever you changed it to in the advanced config)
 * User: indigo (or whatever you changed it to in the advanced config)
 * Password: indigo (or whatever you changed it to in the advanced config)
+* "Server" access mode is sugggested, but is up to your preference.
 
 # Example Dashboard
 1. On the left side of Grafana, select the "+" Icon, then select "Import"
@@ -30,6 +31,11 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 3. Select the data source you set up in the initial configuration
 
 Once you create your first dashboard using the example provided, you should see the panels but may not see much data if the Grafana Indigo plugin has not been running for long.  Let the plugin begin to log more data and you will start to see your devices load on your dashboard.
+
+# Troubleshooting
+* If you receive a "bad gateway" error in your dashboard, check your data source.  USe the "Test" button to see if Grafana is connecting to Influx correctly.  Check your URL in particular, and read the note above about how the example value that Grafana places in the URL field is not a replacement for skipping putting in your URL.
+* Check the forums for others that have had the same issue: https://forums.indigodomo.com/viewforum.php?f=279
+
 
 # Migration of a previous instance of InfluxDB
 To move your prior instance of Influx:
