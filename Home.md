@@ -19,7 +19,7 @@ Both InfluxDB and Grafana are included within the plugin, nothing is installed o
 5. Browse to the Data Sources and create a new Data Source
 * Name: Indigo
 * Type: InfluxDB
-* URL: http://localhost:8086
+* URL: http://localhost:8086.   <- MAKE SURE YOU ACTUALLY TYPE THIS INTO THE FIELD.  Grafana includes a default value that makes it seem like you already have the field completed.  This is just an example, and you must put in your URL manually or your data soruce will not work.
 * Database: indigo (or whatever you changed it to in the advanced config)
 * User: indigo (or whatever you changed it to in the advanced config)
 * Password: indigo (or whatever you changed it to in the advanced config)
